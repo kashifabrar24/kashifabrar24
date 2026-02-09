@@ -1,4 +1,4 @@
-<img width="933" height="1335" alt="image" src="https://github.com/user-attachments/assets/1b0cb39e-3e09-46b1-8bf8-a5899ea1383c" /># 💫 About Me:
+# 💫 About Me:
 👨‍💻 About Me<br><br>🎓 I’m currently working on<br>Building my skills through hands-on projects while pursuing Integrated M.Tech in Data Science & Computer Science at VIT Vellore. I’ve also completed a Python Development Internship at Cognifyz Technologies and I’m actively doing Web Development alongside my studies.<br><br>👯 I’m looking to collaborate on<br>Beginner-friendly open-source projects, college projects, and learning-based tech communities where I can grow and contribute.<br><br>🤝 I’m looking for help with<br>Data Structures & Algorithms, backend development concepts, and guidance on building real-world projects.<br><br>🌱 I’m currently learning<br>DSA, Java, Git & GitHub, SQL, Web Development, and basic system design concepts.<br><br>💬 Ask me about<br>Python, beginner-level web development, internships, and getting started with coding projects.<br><br>⚡ Fun fact<br>I enjoy debugging code more than writing it 😄
 
 
